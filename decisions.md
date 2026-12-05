@@ -1,8 +1,8 @@
 # Decision record
 
-Name:
-Roll:
-Repository URL:
+Name: Kazi Shamil Akram
+Roll: 1518
+Repository URL: https://github.com/Rudra-iit/Agentic-Assignment-4
 
 ## Baseline
 
