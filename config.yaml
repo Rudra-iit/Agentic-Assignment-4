@@ -2,7 +2,7 @@
 #   python -m retrieval.report --set tokenizer=stem --compare baseline
 # then write your final choices here.
 
-tokenizer: split        # D1  split | words | stem | ngrams
+tokenizer: ngrams        # D1  split | words | stem | ngrams
 chunker: whole          # D2  whole | heading
 add_title: false        # D2  true = put the notice title and date on every chunk
 retriever: bm25         # D3  bm25 | dense | hybrid
