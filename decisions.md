@@ -28,8 +28,8 @@ no-answer = share of no-answer questions where search returned nothing.  stale =
 
 | Option | Recall@10 | MRR | Slices that changed |
 |--------|----------:|----:|---------------------|
-| split (baseline) | | | |
-| words | | | |
+| split (baseline) |0.76 |0.67 |-(no-answer 0.60   stale 0.07   0.1 ms/query) |
+| words |0.77 (+0.01) |0.67 (-0.00) |date: recall = +0.10)/ MRR = +0.02); table: recall = 1.00 (+0.00)/ MRR = 0.81 (-0.06) |
 | stem | | | |
 | ngrams | | | |
 
