@@ -7,7 +7,21 @@ Repository URL: https://github.com/Rudra-iit/Agentic-Assignment-4
 ## Baseline
 
 ```
-paste the output of: python -m retrieval.report --save baseline
+questions 50   Recall@10 0.76   MRR 0.67   no-answer 0.60   stale 0.07   0.1 ms/query
+
+slice              n   recall      MRR
+bangla             6     1.00     0.83
+bangla→english     6     0.00     0.00
+banglish           5     0.60     0.50
+course_code        5     1.00     0.77
+date               5     0.40     0.27
+english            8     1.00     1.00
+permission         3     1.00     1.00
+stale              3     1.00     1.00
+table              4     1.00     0.88
+
+recall = share of questions whose notice is in the top 10.  MRR = how near the top (1.0 = always first).
+no-answer = share of no-answer questions where search returned nothing.  stale = an old, replaced notice came first.
 ```
 
 ## D1. Tokenizer
