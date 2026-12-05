@@ -33,9 +33,9 @@ no-answer = share of no-answer questions where search returned nothing.  stale =
 | stem |0.77 (+0.01) |0.67 (-0.00) |date recall = +0.10/ MRR = +0.02; table MRR = -0.06; no_answer 0.20 (-0.40) |
 | ngrams |0.77 (+0.01) |0.71 (+0.04) |bangla MRR +0.08; course_code MRR +0.13; date recall +0.10/ MRR +0.17; table MRR -0.07; no_answer 0.00 (-0.60) |
 
-**I chose:**
-**Because:**
-**What it costs:**
+**I chose:*ngrams*
+**Because:*It improves MRR in bangla, course_code, and date, thus making finding relevant answers easy.*
+**What it costs:*The no_answer is 0.00, so even when an answer isn't desired, it returns something.*
 
 ## D2. Chunking
 
