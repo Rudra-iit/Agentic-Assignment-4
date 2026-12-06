@@ -53,13 +53,13 @@ What it costs: *It sacrifices higher MRR for date-based quaries due to date MRR 
 
 | Option | Recall@10 | MRR | ms / query | bangla→english recall |
 |--------|----------:|----:|-----------:|----------------------:|
-| bm25 | | | | |
-| dense | | | | |
-| hybrid | | | | |
+| bm25 |0.79 (+0.03) |0.68 (+0.01) |0.1 |0.00 (+0.00) |
+| dense |0.78 (+0.02) |0.71 (+0.04) |19.4 |0.33 (+0.33) |
+| hybrid |0.78 (+0.02) |0.70 (+0.03) |17.4 |0.17 (+0.17) |
 
-**I chose:**
-**Because:**
-**What it costs:**
+I chose: *hybrid*
+Because: *It shows higher recall for date query, leading to more relvant results.*
+What it costs: *It sacrifices some MRR, leading to them not being ranked the highest.*
 
 ## D4. Old notices
 
