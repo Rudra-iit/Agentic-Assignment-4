@@ -65,11 +65,11 @@ What it costs: *It sacrifices some MRR, leading to them not being ranked the hig
 
 | drop_superseded | Recall@10 | stale | Questions that changed (from --misses) |
 |-----------------|----------:|------:|----------------------------------------|
-| false | | | |
-| true | | | |
+| false |0.76 |stale 0.07 |11 misses (q015, q016, q017, q018, q019, q020, q023. q024, q032, q033) |
+| true |0.73 (-0.02) |0.66 (-0.01) |13 misses (q015, q016, q017, q018, q019, q020, q023. q024, q031, q032, q033, q036) |
 
-**I chose:**
-**Because:**
+I chose: *false*
+Because: *It misses fewer questions.*
 
 ## The club notice (IIT-2026-155)
 
