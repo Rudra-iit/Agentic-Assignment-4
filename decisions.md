@@ -41,13 +41,13 @@ What it costs: *The no_answer is 0.00, so even when an answer isn't desired, it 
 
 | Option | Recall@10 | MRR | Slices that changed |
 |--------|----------:|----:|---------------------|
-| whole (my D1) | | | |
-| heading | | | |
-| heading + add_title | | | |
+| whole (my D1) |0.77 (+0.01) |0.71 (+0.04) |bangla MRR +0.08; course_code MRR +0.13; date recall +0.10/ MRR +0.17; table MRR -0.07 |
+| heading |0.79 (+0.03) |0.68 (+0.01) |bangla MRR +0.08; course_code MRR +0.13; date recall +0.10/ MRR +0.17; table MRR -0.07 |
+| heading + add_title |0.79 (+0.03) |0.67 (-0.00) |banglish recall +0.20; course_code MRR +0.03; date recall +0.10 / MRR +0.23; stale MRR -0.27; table MRR -0.17 |
 
-**I chose:**
-**Because:**
-**What it costs:**
+I chose: *heading*
+Because: *It gives much better handling of up-to-date date results due to stale being better.*
+What it costs: *It sacrifices higher MRR for date-based quaries due to date MRR increasing less in heading (+0.17) compared to heading + add_title (+0.23).*
 
 ## D3. Retriever
 
